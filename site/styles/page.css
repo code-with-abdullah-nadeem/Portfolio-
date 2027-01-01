@@ -1,0 +1,41 @@
+/* Project, About and 404 pages. Loaded after main.css, which holds the fonts, colours and buttons. */
+.page{background:var(--paper);min-height:var(--vh)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1120px;margin-inline:auto;padding:16px var(--pad)}
+.bar .logo{padding-left:0;color:#000}
+.bar nav{display:flex;align-items:center;gap:4px}
+.bar nav a:not(.btn){padding:10px 12px;font-size:14px;line-height:20px;font-weight:600}
+.bar nav a:not(.btn):hover,.crumbs a:hover{color:var(--sky)}
+.bar .btn{padding:10px 16px;font-size:14px;line-height:20px}
+.wrap{max-width:1120px;margin-inline:auto;padding:24px var(--pad) 96px;display:grid;grid-template-columns:minmax(0,1fr);gap:56px}
+.crumbs{font-size:14px;line-height:20px;color:#565b69}
+.crumbs a{text-decoration:underline;text-underline-offset:4px}
+.top{display:grid;gap:16px;justify-items:start}
+.top h1{font-size:clamp(48px,11vw,128px);line-height:.92;font-weight:700;letter-spacing:-.05em}
+.top h1 small{display:block;margin-top:20px;font-size:clamp(24px,4vw,40px);line-height:1.1;font-weight:600;letter-spacing:-.03em;max-width:24ch}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;border:1.5px solid #000;border-radius:999px;background:#fff;font-size:14px;line-height:20px;font-weight:600}
+.tag::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--sky)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn-line{border:1.5px solid #000;background:#fff}.btn-line:hover{background:var(--yellow)}
+.scene{position:relative;border:1.5px solid #000;border-radius:16px;overflow:hidden;background:#181818}
+.scene canvas{width:100%;height:auto;aspect-ratio:16/9}
+.scene button{position:absolute;left:12px;bottom:12px;min-height:44px;padding:8px 16px;border-radius:999px;background:rgba(0,0,0,.8);color:#fff;font-size:14px;font-weight:600}
+.cols{display:grid;gap:40px}
+.prose{display:grid;gap:16px;align-content:start}
+.prose h2,.list h2{font-size:30px;line-height:36px;font-weight:600;letter-spacing:-.03em}
+.prose p{font-size:18px;line-height:30px;max-width:62ch;color:#1f2430;text-wrap:pretty}
+.prose a{text-decoration:underline;text-underline-offset:4px}.prose a:hover{color:var(--sky)}
+.list{display:grid;gap:16px}
+.list dl{display:grid}
+.list dl>div{display:grid;gap:4px;padding:20px 0;border-top:1.5px solid #000}
+.list dl>div:last-child{border-bottom:1.5px solid #000}
+.list dt{font-size:20px;line-height:28px;font-weight:600}
+.list dd{max-width:60ch;color:#3a3f4d}
+.stack{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.stack li{padding:6px 12px;border:1.5px solid #000;border-radius:999px;background:#fff;font-size:14px;line-height:20px;font-weight:600}
+.cast{display:grid;gap:16px}
+.next{display:grid;gap:16px;justify-items:start;padding:40px 24px;border-radius:16px;background:var(--sky);color:#fff}
+.next h2{font-size:clamp(32px,6vw,60px);line-height:1;font-weight:600;letter-spacing:-.04em;max-width:16ch}
+.more{display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:600}
+.more a{padding:6px 0;text-decoration:underline;text-underline-offset:4px}.more a:hover{color:var(--sky)}
+@media(max-width:719px){.scene canvas{aspect-ratio:4/5}.bar nav a:not(.btn):not(.keep){display:none}}
+@media(min-width:800px){.cols{grid-template-columns:1fr 1fr;gap:64px}.next{padding:56px}.cast{grid-template-columns:repeat(3,1fr)}.list dl>div{grid-template-columns:280px 1fr;gap:32px}}
